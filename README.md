@@ -1,5 +1,5 @@
 # ☕ CozyBean Café — เว็บไซต์ร้านคาเฟ่ออนไลน์เชื่อมต่อฐานข้อมูล MongoDB
-โครงงานประจำรายวิชา **1322208 ระบบฐานข้อมูลและข้อมูลขนาดใหญ่ (Database Systems and Big Data)**
+โครงงานประจำรายวิชา **1322312 การพัฒนาระบบเว็บแบบครบวงจร (Full Stack Web Development)**
 
 ## วิธีติดตั้งและรันโปรเจกต์
 1. เปิดไฟล์ `.env` แล้วนำ Connection String จาก **MongoDB Atlas** มาใส่หลัง `MONGODB_URI=`
